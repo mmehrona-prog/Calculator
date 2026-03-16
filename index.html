@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор себестоимости ингредиентов</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <div class="calculator">
+        <h2>Калькулятор себестоимости</h2>
+        <div id="ingredients-container">
+            <div class="ingredient-row">
+                <input type="text" class="name-input" placeholder="Название">
+                <input type="number" class="price-input" placeholder="Цена за ед." min="0" step="0.01">
+                <input type="number" class="qty-input" placeholder="Кол-во" min="0" step="0.01">
+                <button class="delete-btn" onclick="removeRow(this)">✕</button>
+            </div>
+        </div>
+        <div class="controls">
+            <button class="add-btn" onclick="addRow()">+ Добавить строку</button>
+            <button class="calc-btn" onclick="calculateTotal()">Рассчитать</button>
+        </div>
+        <div class="result">
+            Итоговая стоимость: <span id="total-cost">0.00</span> сомони
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
